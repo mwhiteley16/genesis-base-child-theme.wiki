@@ -51,17 +51,19 @@ Below is the file organization for the `scss`. Be sure to output any custom ACF 
 |   ...
 |
 |-- blocks/
+|---- acf/     # acf block styles
+|     | _blocks-max-width.scss
+|     | _blocks-block-name.scss     # for blocks with a large stylesheet, this should be compiled to /css-output folder and targeting when creating acf block
 |---- core/     # modified core block styles
 |     | _blocks-core-buttons.scss
 |     | _blocks-core-columns.scss
 |     ...
-|---- css-output/     # CSS output files for custom ACF blocks (see instructions below)
-|     | _blocks-max-width.css
+|---- css-output/     # CSS output files for custom ACF blocks with large stylesheets (see instructions below)
+|     | _blocks-block-name.css
 |     ...
 |
 |  | _blocks-acf.scss             # core ACF block styles
-|  | _blocks-base.scss            # base ACF blocks styles, use @import to pull in all partials from /core blocks folder
-|  | _blocks-custom-block.scss    # custom block styles, this should be compiled to /css-output folder and targeting when creating acf block
+|  | _blocks-base.scss            # base ACF blocks styles, use @import to pull in all partials from /core blocks and /acf blocks folder
 |   ...
 |
 |-- forms/
